@@ -1,12 +1,13 @@
 # Project Repository
 
 ## Professional Publications
-- VSA Business App
-- VSA Website
-- KAR Website
+- Elson Creative Website
 - The Lillie's Pad Website
 - Jojo's Toy Chest Website
-
+- VSA Website
+- KAR Website
+- VSA Business App
+  
 ## Computer Science Projects
 - Terminal Executable Pet Adoption System
 - HPCC Analysis/Syntax Parser and Multiprocessing
